@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact — Cook and the Chef</title>
+<meta name="description" content="Get in touch with Cook and the Chef for event catering inquiries.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="site-header">
+  <nav class="nav">
+    <a href="index.html" class="logo">Cook and the <span class="dot">Chef</span></a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="menus.html">Menus</a></li>
+      <li><a href="booking.html">Booking</a></li>
+      <li><a href="contact.html" class="active">Contact</a></li>
+    </ul>
+    <div class="nav-cta">
+      <a href="booking.html" class="btn btn-primary">Schedule a Consultation</a>
+      <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+      </button>
+    </div>
+  </nav>
+</header>
+
+<section class="page-hero">
+  <div class="wrap">
+    <div class="eyebrow">Get in Touch</div>
+    <h1>Questions before<br>you book?</h1>
+    <p class="lede" style="max-width:600px;">For most events, booking a tasting is the fastest path forward. But if you've got questions first, send a note and we'll get back to you within a business day.</p>
+  </div>
+</section>
+
+<section class="section-tight">
+  <div class="wrap contact-grid">
+
+    <div>
+      <h3 style="margin-bottom:1.2em;">Send a message</h3>
+      <form id="contact-form">
+        <div class="field-row">
+          <div class="field">
+            <label for="c-name">Full name</label>
+            <input type="text" id="c-name" required>
+          </div>
+          <div class="field">
+            <label for="c-email">Email</label>
+            <input type="email" id="c-email" required>
+          </div>
+        </div>
+        <div class="field">
+          <label for="c-subject">Subject</label>
+          <select id="c-subject">
+            <option>General inquiry</option>
+            <option>Menu question</option>
+            <option>Existing booking</option>
+            <option>Press / partnerships</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="c-message">Message</label>
+          <textarea id="c-message" required placeholder="Tell us a bit about your event or question..."></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary" style="width:100%; justify-content:center;">Send Message</button>
+        <div id="contact-success" class="success-box">Thanks for reaching out — we'll reply within 1 business day.</div>
+      </form>
+    </div>
+
+    <div>
+      <h3 style="margin-bottom:1.2em;">Direct info</h3>
+      <div class="info-row"><span class="k">Email</span><span>hello@cookandthechef.co</span></div>
+      <div class="info-row"><span class="k">Phone</span><span>(415) 555-0148 — call or text</span></div>
+      <div class="info-row"><span class="k">Service area</span><span>San Francisco Bay Area, up to 90 min out for larger events</span></div>
+      <div class="info-row"><span class="k">Hours</span><span>Tue–Sat, 9am–6pm (closed Mondays)</span></div>
+      <div class="info-row"><span class="k">Lead time</span><span>Minimum 3 weeks' notice for most events</span></div>
+
+      <div class="map-block">Service area map placeholder</div>
+    </div>
+
+  </div>
+</section>
+
+<section>
+  <div class="cta-band">
+    <h2>Prefer to just pick a date?</h2>
+    <p>Skip the form and grab a tasting slot directly.</p>
+    <a href="booking.html" class="btn btn-dark">Schedule a Consultation</a>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="logo" style="margin-bottom:1em;">Cook and the <span class="dot">Chef</span></div>
+        <p style="max-width:280px;">A small curated catering studio designing custom, globally-inspired menus for private events.</p>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <ul class="footer-links">
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="menus.html">Menus & Services</a></li>
+          <li><a href="booking.html">Schedule a Consultation</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul class="footer-links">
+          <li>hello@cookandthechef.co</li>
+          <li>(415) 555-0148 (call or text)</li>
+          <li>San Francisco Bay Area</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Cook and the Chef. All rights reserved.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

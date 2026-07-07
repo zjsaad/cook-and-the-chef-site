@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Menus & Services — Cook and the Chef</title>
+<meta name="description" content="Browse Cook and the Chef's global menu library and catering service packages.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="site-header">
+  <nav class="nav">
+    <a href="index.html" class="logo">Cook and the <span class="dot">Chef</span></a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="menus.html" class="active">Menus</a></li>
+      <li><a href="booking.html">Booking</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <div class="nav-cta">
+      <a href="booking.html" class="btn btn-primary">Schedule a Consultation</a>
+      <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+      </button>
+    </div>
+  </nav>
+</header>
+
+<section class="page-hero">
+  <div class="wrap">
+    <div class="eyebrow">Menus & Services</div>
+    <h1>Every menu is a<br>starting point.</h1>
+    <p class="lede" style="max-width:620px;">Below is a taste of past menus, organized by region, plus the service packages we build events around. Nothing here is fixed — think of it as a conversation starter for your own custom menu.</p>
+  </div>
+</section>
+
+<section class="section-tight">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Menu Library</div>
+      <h2>A sample from recent tastings</h2>
+    </div>
+
+    <div class="filter-bar" id="filter-bar">
+      <button class="filter-btn active" data-filter="all">All</button>
+    </div>
+
+    <div class="menu-grid" id="menu-grid" data-state="loading">
+      <p id="menu-status" style="color:var(--muted); font-family:var(--mono); font-size:.85rem;">Loading menu…</p>
+    </div>
+  </div>
+</section>
+
+<section class="section-alt">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Service Packages</div>
+      <h2>Three ways to work with us</h2>
+    </div>
+    <div class="grid-3">
+      <div class="pkg-card">
+        <h3>Essential</h3>
+        <p>Drop-off catering for smaller gatherings.</p>
+        <div class="pkg-price">$45<span>/ guest, min. 15</span></div>
+        <ul class="pkg-list">
+          <li>3-course custom menu</li>
+          <li>Disposable serveware</li>
+          <li>Drop-off & setup</li>
+          <li>Dietary accommodations</li>
+        </ul>
+        <a href="booking.html" class="btn btn-outline" style="width:100%;justify-content:center;">Book This</a>
+      </div>
+      <div class="pkg-card featured">
+        <span class="pkg-badge">Most Booked</span>
+        <h3>Curated</h3>
+        <p>Full-service catering with on-site staff.</p>
+        <div class="pkg-price">$85<span>/ guest, min. 20</span></div>
+        <ul class="pkg-list">
+          <li>5-course custom menu</li>
+          <li>On-site chef & servers</li>
+          <li>Rental china & glassware</li>
+          <li>In-person tasting included</li>
+          <li>Full setup & breakdown</li>
+        </ul>
+        <a href="booking.html" class="btn btn-primary" style="width:100%;justify-content:center;">Book This</a>
+      </div>
+      <div class="pkg-card">
+        <h3>Bespoke</h3>
+        <p>Multi-day events, weddings, and large private functions.</p>
+        <div class="pkg-price">Custom<span>quoted per event</span></div>
+        <ul class="pkg-list">
+          <li>Unlimited menu revisions</li>
+          <li>Multiple tastings</li>
+          <li>Full event-day team</li>
+          <li>Bar & beverage pairing</li>
+          <li>Dedicated events lead</li>
+        </ul>
+        <a href="contact.html" class="btn btn-outline" style="width:100%;justify-content:center;">Inquire</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="cta-band">
+    <h2>Don't see what you're craving?</h2>
+    <p>That's the point — tell us and we'll build it into your menu.</p>
+    <a href="booking.html" class="btn btn-dark">Schedule a Consultation</a>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="logo" style="margin-bottom:1em;">Cook and the <span class="dot">Chef</span></div>
+        <p style="max-width:280px;">A small curated catering studio designing custom, globally-inspired menus for private events.</p>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <ul class="footer-links">
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="menus.html">Menus & Services</a></li>
+          <li><a href="booking.html">Schedule a Consultation</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul class="footer-links">
+          <li>hello@cookandthechef.co</li>
+          <li>(415) 555-0148 (call or text)</li>
+          <li>San Francisco Bay Area</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Cook and the Chef. All rights reserved.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/PapaParse/5.4.1/papaparse.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Schedule a Consultation — Cook and the Chef</title>
+<meta name="description" content="Pick a date and time for your Cook and the Chef tasting or event consult.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="site-header">
+  <nav class="nav">
+    <a href="index.html" class="logo">Cook and the <span class="dot">Chef</span></a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="menus.html">Menus</a></li>
+      <li><a href="booking.html" class="active">Booking</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <div class="nav-cta">
+      <a href="booking.html" class="btn btn-primary">Schedule a Consultation</a>
+      <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+      </button>
+    </div>
+  </nav>
+</header>
+
+<section class="page-hero">
+  <div class="wrap">
+    <div class="eyebrow">Schedule a Consultation</div>
+    <h1>Pick a date.<br>We'll bring the menu.</h1>
+    <p class="lede" style="max-width:600px;">Tastings run about 45 minutes and cover 4–5 dishes built around your event. Select an open date and time, then tell us a bit about what you're planning.</p>
+  </div>
+</section>
+
+<section class="section-tight">
+  <div class="wrap booking-layout">
+
+    <div class="cal-card">
+      <div class="cal-header">
+        <button class="cal-nav-btn" id="cal-prev" aria-label="Previous month">‹</button>
+        <h3 id="cal-month-label">Month Year</h3>
+        <button class="cal-nav-btn" id="cal-next" aria-label="Next month">›</button>
+      </div>
+      <div class="cal-grid" id="cal-grid"></div>
+      <div class="cal-legend">
+        <span><span class="legend-dot" style="background:var(--ink)"></span>Available</span>
+        <span><span class="legend-dot" style="background:rgba(246,241,231,.2)"></span>Unavailable</span>
+        <span><span class="legend-dot" style="background:var(--saffron)"></span>Selected</span>
+      </div>
+
+      <div id="slot-row" class="slot-row"></div>
+      <div id="selection-summary" class="selection-summary"></div>
+    </div>
+
+    <div>
+      <h3 style="margin-bottom:1em;">Your details</h3>
+      <form id="booking-form">
+        <input type="hidden" id="selected-date-input">
+        <input type="hidden" id="selected-slot-input">
+        <div class="field-row">
+          <div class="field">
+            <label for="b-name">Full name</label>
+            <input type="text" id="b-name" required>
+          </div>
+          <div class="field">
+            <label for="b-email">Email</label>
+            <input type="email" id="b-email" required>
+          </div>
+        </div>
+        <div class="field-row">
+          <div class="field">
+            <label for="b-phone">Phone</label>
+            <input type="tel" id="b-phone">
+          </div>
+          <div class="field">
+            <label for="b-guests">Estimated guest count</label>
+            <input type="number" id="b-guests" min="1">
+          </div>
+        </div>
+        <div class="field">
+          <label for="b-event-type">Event type</label>
+          <select id="b-event-type">
+            <option>Private dinner</option>
+            <option>Wedding</option>
+            <option>Corporate event</option>
+            <option>Birthday / celebration</option>
+            <option>Other</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="b-notes">Anything we should know?</label>
+          <textarea id="b-notes" placeholder="Cuisine you're drawn to, dietary needs, venue details..."></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary" style="width:100%; justify-content:center;">Request This Tasting</button>
+        <p class="form-note" style="margin-top:1em;">This is a request, not a confirmed booking — we'll follow up by email within 1 business day.</p>
+        <div id="booking-success" class="success-box">Thanks! Your tasting request has been noted — we'll confirm by email shortly.</div>
+      </form>
+    </div>
+
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="logo" style="margin-bottom:1em;">Cook and the <span class="dot">Chef</span></div>
+        <p style="max-width:280px;">A small curated catering studio designing custom, globally-inspired menus for private events.</p>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <ul class="footer-links">
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="menus.html">Menus & Services</a></li>
+          <li><a href="booking.html">Schedule a Consultation</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul class="footer-links">
+          <li>hello@cookandthechef.co</li>
+          <li>(415) 555-0148 (call or text)</li>
+          <li>San Francisco Bay Area</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Cook and the Chef. All rights reserved.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
